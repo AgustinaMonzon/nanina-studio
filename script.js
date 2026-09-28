@@ -1,34 +1,49 @@
 const urlAPI = 'https://script.google.com/macros/s/AKfycbw87nIVDPQ6bNHsXONfJRHzXvfx_bX4GKhVJYxb8XWiuatDmtBeXHm_IC8RyiO7EzIyRA/exec';
 
-const hC = ["09:30", "10:00", "10:30", "11:00", "11:30", "12:00", "12:30", "13:00", "13:30", "14:00", "14:30", "15:00", "15:30", "16:00", "16:30", "17:00", "17:30", "18:00", "18:30", "19:00"];
 
+// ==================== ARRAYS DE HORARIOS ====================
+const hC = [
+    "10:00", "10:30", "11:00", "11:30", "12:00", "12:30", 
+    "13:00", "13:30", "14:00", "14:30", "15:00", "15:30", 
+    "16:00", "16:30", "17:00", "17:30", "18:00"
+]; 
+
+const hManana = ["10:00", "10:30", "11:00", "11:30", "12:00"]; 
+
+// ==================== DISPONIBILIDAD OCTUBRE 2026 ====================
 const disp = {
-    "Martes 1": hC,
-    "Miércoles 2": hC,
-    "Jueves 3": hC,
-    "Viernes 4": hC,
-    "Sábado 5": hC,
-    "Lunes 7": hC,
-    "Martes 8": hC,
-    "Miércoles 9": hC,
-    "Jueves 10": hC,
-    "Viernes 11": hC,
-    "Sábado 12": hC,
-    "Lunes 14": hC,
-    "Martes 15": hC,
-    "Miércoles 16": hC,
-    "Jueves 17": hC,
-    "Viernes 18": hC,
-    "Sábado 19": hC,
-    "Lunes 21": hC,
-    "Martes 22": hC,
-    "Miércoles 23": hC,
-    "Jueves 24": hC,
-    "Viernes 25": hC,
-    "Sábado 26": hC,
-    "Lunes 28": hC,
-    "Martes 29": hC,
-    "Miércoles 30": hC
+    // Septiembre[cite: 1]
+    "Martes 29": hC,      //[cite: 1]
+    "Miércoles 30": hC,   //[cite: 1]
+
+    // Octubre[cite: 1]
+    "Jueves 1": hManana,   //[cite: 1]
+    "Viernes 2": hManana,  //[cite: 1]
+    // Sábado 3: NO DISPONIBLE[cite: 1]
+    "Lunes 5": hManana,    //[cite: 1]
+    "Martes 6": hManana,   //[cite: 1]
+    //"Miércoles 7": hC,    //[cite: 1]
+    "Jueves 8": hManana,   //[cite: 1]
+    "Viernes 9": hManana,  //[cite: 1]
+    "Sábado 10": hManana,  //[cite: 1]
+    "Lunes 12": hManana,   //[cite: 1]
+    "Martes 13": hManana,  //[cite: 1]
+    "Miércoles 14": hC,   //[cite: 1]
+    "Jueves 15": hC,      //[cite: 1]
+    "Viernes 16": hManana, //[cite: 1]
+    // Sábado 17: NO DISPONIBLE[cite: 1]
+    "Lunes 19": hManana,   //[cite: 1]
+    "Martes 20": hManana,  //[cite: 1]
+    "Miércoles 21": hManana, //[cite: 1]
+    "Jueves 22": hC,      //[cite: 1]
+    "Viernes 23": hManana, //[cite: 1]
+    "Sábado 24": hManana,  //[cite: 1]
+    "Lunes 26": hManana,   //[cite: 1]
+    "Martes 27": hManana,  //[cite: 1]
+    "Miércoles 28": hManana, //[cite: 1]
+    "Jueves 29": hManana,  //[cite: 1]
+    "Viernes 30": hManana, //[cite: 1]
+    "Sábado 31": hManana   //[cite: 1]
 };
 
 const nombresDias = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
