@@ -54,34 +54,19 @@ let estrellasSel = 0;
 const normalizar = (texto) => texto ? texto.toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim() : "";
 
 function init() {
-    const hoy = new Date().getDate();
     if (!sD) return;
     sD.innerHTML = '';
 
+    // Carga TODOS los días definidos en disp exactamente en el orden en que están escritos
     Object.keys(disp).forEach(d => {
-        const numeroDia = parseInt(d.match(/\d+/));
-
-        // El truco del 32 para que salte a junio completo sin cortarse en el 10
-        if (numeroDia >= hoy || (hoy === 31 && numeroDia < 32)) {
-            let o = document.createElement('option');
-            o.value = d; o.text = d;
-            sD.appendChild(o);
-        }
+        let o = document.createElement('option');
+        o.value = d;
+        o.text = d;
+        sD.appendChild(o);
     });
 
     if (sD.options.length > 0) upd();
-    cargarReseñas();
-
-    const stars = document.querySelectorAll('.star');
-    stars.forEach(s => {
-        s.onclick = (e) => {
-            estrellasSel = parseInt(e.target.getAttribute('data-value'));
-            stars.forEach(x => {
-                const val = parseInt(x.getAttribute('data-value'));
-                x.classList.toggle('active', val <= estrellasSel);
-            });
-        };
-    });
+    if (typeof cargarReseñas === 'function') cargarReseñas();
 }
 
 async function upd() {
