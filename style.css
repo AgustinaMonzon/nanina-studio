@@ -8,138 +8,168 @@
   --sombra-suave: 0 15px 40px rgba(212, 165, 165, 0.15);
 }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 body {
   background-color: #FAF8F8;
   color: var(--texto-principal);
   font-family: 'Montserrat', sans-serif;
-  display: flex; 
-  flex-direction: column; 
-  align-items: center; 
-  padding: 20px 15px 0; /* Sin padding abajo para evitar el espacio extra */
-  min-height: auto; /* Evita que el móvil fuerce espacio en blanco al final */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 15px 0;
+  min-height: auto;
   margin: 0;
 }
 
 /* CONTENEDOR PRINCIPAL (TARJETA SUPERIOR) */
 .booking-card {
-  max-width: 450px; 
-  width: 100%; 
-  background: var(--fondo-crema); 
+  max-width: 450px;
+  width: 100%;
+  background: var(--fondo-crema);
   border-radius: 30px;
-  overflow: hidden; 
-  text-align: center; 
+  overflow: hidden;
+  text-align: center;
   box-shadow: var(--sombra-suave);
   border: 1px solid rgba(212, 165, 165, 0.2);
 }
 
-.floral-top, .floral-bottom { 
-  width: 100%; 
-  line-height: 0; 
+.floral-top,
+.floral-bottom {
+  width: 100%;
+  line-height: 0;
 }
 
-.floral-img { width: 100%; height: auto; display: block; }
-
-.main-photo { 
-  width: 100%; 
-  max-width: 320px; 
-  margin: -15px auto 0; 
-  display: block; 
-  filter: drop-shadow(0 5px 15px rgba(0,0,0,0.07)); 
+.floral-img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
-.subtitle { 
-  font-size: 1.3rem; 
-  letter-spacing: 6px; 
-  color: var(--dorado); 
-  text-transform: uppercase; 
-  font-weight: 600; 
-  margin: 5px 0; 
-}
-.subtitle1 { 
-  font-size: 0.7rem; 
-  letter-spacing: 6px; 
-  color: var(--dorado); 
-  text-transform: uppercase; 
-  font-weight: 600; 
-  margin: 5px 0; 
+.main-photo {
+  width: 100%;
+  max-width: 320px;
+  margin: -15px auto 0;
+  display: block;
+  filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.07));
 }
 
-.gold-divider { 
-  width: 40px; 
-  height: 1px; 
-  background: var(--dorado-brillante); 
-  margin: 10px auto 25px; 
-  opacity: 0.6; 
+.subtitle {
+  font-size: 1.3rem;
+  letter-spacing: 6px;
+  color: var(--dorado);
+  text-transform: uppercase;
+  font-weight: 600;
+  margin: 5px 0;
 }
 
-.info-box { margin-bottom: 35px; padding: 0 25px; }
-
-.location-link { 
-  color: var(--texto-principal); 
-  text-decoration: none; 
-  font-weight: 500; 
-  border-bottom: 1px solid var(--dorado-brillante); 
-  font-size: 0.9rem; 
+.subtitle1 {
+  font-size: 0.7rem;
+  letter-spacing: 6px;
+  color: var(--dorado);
+  text-transform: uppercase;
+  font-weight: 600;
+  margin: 5px 0;
 }
 
-.horario-texto { 
-  font-size: 0.95rem; 
-  color: var(--texto-secundario); 
-  margin-top: 10px; 
+.gold-divider {
+  width: 40px;
+  height: 1px;
+  background: var(--dorado-brillante);
+  margin: 10px auto 25px;
+  opacity: 0.6;
+}
+
+.info-box {
+  margin-bottom: 35px;
+  padding: 0 25px;
+}
+
+.location-link {
+  color: var(--texto-principal);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid var(--dorado-brillante);
+  font-size: 0.9rem;
+}
+
+.horario-texto {
+  font-size: 0.95rem;
+  color: var(--texto-secundario);
+  margin-top: 10px;
 }
 
 /* SECCIÓN TURNERO */
-.booking-form { 
-  padding: 35px 25px; 
-  margin: 0 15px 30px; 
-  background: #FFFFFF; 
-  border-radius: 20px; 
-  border: 1px solid var(--rosa-suave); 
+.booking-form {
+  padding: 35px 25px;
+  margin: 0 15px 30px;
+  background: #FFFFFF;
+  border-radius: 20px;
+  border: 1px solid var(--rosa-suave);
 }
 
-.booking-form h3 { 
-  font-family: 'Cormorant Garamond', serif; 
-  font-size: 1.8rem; 
-  color: var(--texto-principal); 
-  margin-bottom: 20px; 
-  font-style: italic; 
+.booking-form h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  color: var(--texto-principal);
+  margin-bottom: 20px;
+  font-style: italic;
 }
 
-.form-group { text-align: left; margin-bottom: 15px; }
-
-.form-group label { 
-  font-size: 0.8rem; 
-  color: var(--dorado); 
-  text-transform: uppercase; 
-  font-weight: 600; 
-  display: block; 
-  margin-bottom: 8px; 
+.form-group {
+  text-align: left;
+  margin-bottom: 15px;
 }
 
-select { 
-  width: 100%; 
-  padding: 15px; 
-  background: #FAFAFA; 
-  border: 1px solid #E0E0E0; 
-  border-radius: 10px; 
-  font-family: 'Montserrat'; 
-  color: var(--texto-principal); 
+.form-group label {
+  font-size: 0.8rem;
+  color: var(--dorado);
+  text-transform: uppercase;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+select,
+input[type="date"].input-field {
+  width: 100%;
+  padding: 15px;
+  background: #FAFAFA;
+  border: 1px solid #E0E0E0;
+  border-radius: 10px;
+  font-family: 'Montserrat', sans-serif;
+  color: var(--texto-principal);
   font-size: 1rem;
+  cursor: pointer;
+}
+
+select:focus,
+input[type="date"].input-field:focus {
+  outline: none;
+  border-color: var(--dorado);
+}
+
+input[type="date"].input-field::-webkit-calendar-picker-indicator {
+  filter: sepia(0.6) saturate(1.8) hue-rotate(350deg);
+  cursor: pointer;
 }
 
 /* BOTONES GENERALES */
-#btnWhatsapp, #btnEnviarReseña {
-  background-color: var(--texto-principal); 
-  color: #FFF; 
-  border: none; 
-  padding: 20px; 
+#btnWhatsapp,
+#btnEnviarReseña {
+  background-color: var(--texto-principal);
+  color: #FFF;
+  border: none;
+  padding: 20px;
   border-radius: 50px;
-  width: 100%; 
-  font-weight: 600; 
+  width: 100%;
+  font-weight: 600;
   font-size: 1.1rem;
-  cursor: pointer; 
+  cursor: pointer;
   transition: 0.3s;
   display: flex;
   justify-content: center;
@@ -147,42 +177,46 @@ select {
   gap: 10px;
 }
 
-#btnWhatsapp:hover, #btnEnviarReseña:hover { 
-  background-color: var(--dorado); 
-  transform: translateY(-2px); 
+#btnWhatsapp:hover:not(:disabled),
+#btnEnviarReseña:hover {
+  background-color: var(--dorado);
+  transform: translateY(-2px);
 }
 
-#btnWhatsapp:disabled { opacity: 0.5; cursor: not-allowed; }
+#btnWhatsapp:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
 
-/* SECCIÓN DE RESEÑAS (MISMO ANCHO QUE EL TURNERO) */
-.reviews-section { 
+/* SECCIÓN DE RESEÑAS */
+.reviews-section {
   width: 100%;
-  max-width: 450px; 
-  padding: 0; 
+  max-width: 450px;
+  padding: 0;
 }
 
-#toggle-review-form { 
-  background: none; 
-  border: 1.5px solid var(--dorado); 
-  color: var(--dorado); 
-  padding: 12px 30px; 
-  border-radius: 25px; 
-  cursor: pointer; 
-  font-family: 'Cormorant Garamond', serif; 
-  font-size: 1.1rem; 
-  font-style: italic; 
-  margin: 10px auto 25px; 
-  display: block; 
+#toggle-review-form {
+  background: none;
+  border: 1.5px solid var(--dorado);
+  color: var(--dorado);
+  padding: 12px 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  font-style: italic;
+  margin: 10px auto 25px;
+  display: block;
   transition: 0.3s;
 }
 
-.reviews-form { 
-  background: #FFF; 
-  padding: 35px 25px; /* Igual que .booking-form */
-  margin: 0 15px 30px; /* Igual que .booking-form */
-  border-radius: 20px; 
-  border: 1px solid var(--rosa-suave); 
-  box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+.reviews-form {
+  background: #FFF;
+  padding: 35px 25px;
+  margin: 0 15px 30px;
+  border-radius: 20px;
+  border: 1px solid var(--rosa-suave);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
 }
 
 .reviews-form h3 {
@@ -192,39 +226,45 @@ select {
   color: var(--texto-principal);
 }
 
-.reviews-form input, 
+.reviews-form input,
 .reviews-form textarea {
-  width: 100%; 
-  margin: 12px 0; 
-  padding: 15px; 
-  border-radius: 12px; 
-  border: 1px solid #E0D1B9; 
+  width: 100%;
+  margin: 12px 0;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #E0D1B9;
   font-family: 'Montserrat', sans-serif;
-  font-size: 1rem; 
+  font-size: 1rem;
   background-color: #FAFAFA;
 }
 
-.stars-rating { 
-  font-size: 35px; 
-  margin: 20px 0; 
-  cursor: pointer; 
-  display: flex; 
-  justify-content: center; 
-  gap: 10px; 
+.stars-rating {
+  font-size: 35px;
+  margin: 20px 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
 }
 
-.star { color: #ccc; transition: 0.2s; }
-.star.active { color: var(--dorado) !important; }
+.star {
+  color: #ccc;
+  transition: 0.2s;
+}
+
+.star.active {
+  color: var(--dorado) !important;
+}
 
 /* LISTADO DE RESEÑAS */
-.resena-card { 
-  background: #FFF; 
-  padding: 18px; 
-  margin: 0 15px 15px; 
-  border-radius: 12px; 
-  text-align: left; 
-  border-left: 4px solid var(--dorado); 
-  box-shadow: 0 2px 10px rgba(0,0,0,0.04); 
+.resena-card {
+  background: #FFF;
+  padding: 18px;
+  margin: 0 15px 15px;
+  border-radius: 12px;
+  text-align: left;
+  border-left: 4px solid var(--dorado);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
 }
 
 .sin-resenas {
@@ -235,10 +275,10 @@ select {
   font-weight: 400;
 }
 
-/* FOOTER FINAL (LIMPIO Y SIN ESPACIO SOBRANTE) */
-.site-footer { 
-  padding: 20px 20px 30px; 
-  text-align: center; 
+/* FOOTER FINAL */
+.site-footer {
+  padding: 20px 20px 30px;
+  text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -247,12 +287,12 @@ select {
   margin-top: auto;
 }
 
-.history-text { 
-  font-family: 'Cormorant Garamond', serif; 
-  font-style: italic; 
-  font-size: 1.7rem; 
+.history-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.7rem;
   color: var(--texto-principal);
-  margin-bottom: 5px; 
+  margin-bottom: 5px;
 }
 
 .instagram-link {
@@ -268,11 +308,10 @@ select {
 }
 
 .ig-icon {
-  width: 28px; 
+  width: 28px;
   height: 28px;
 }
 
-/* CORRECCIÓN FINAL PARA MÓVIL */
 .floral-bottom {
-    margin-bottom: -1px;
+  margin-bottom: -1px;
 }
