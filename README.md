@@ -111,7 +111,7 @@ nanina-studio/
 │
 ├── fotos/
 │   ├── desktop.png
-│   ├── turnos-mobile.png
+│   ├── mobile.jpeg
 │   └── resenas.png
 │
 ├── index.html
