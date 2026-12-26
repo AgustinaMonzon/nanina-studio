@@ -25,7 +25,7 @@ Sitio web desarrollado para **Na-Nina Studio**, un espacio de belleza ubicado en
 ### Experiencia mobile
 
 <p align="center">
-  <img src="fotos/turnos-mobile.png" alt="Selector de fecha y horario en dispositivos móviles" width="320">
+  <img src="fotos/turnos-mobile.jpeg" alt="Selector de fecha y horario en dispositivos móviles" width="320">
 </p>
 
 ### Sección de reseñas
