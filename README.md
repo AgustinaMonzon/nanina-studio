@@ -38,11 +38,13 @@ Sitio web desarrollado para **Na-Nina Studio**, un espacio de belleza ubicado en
 
 ## Sobre el proyecto
 
-Na-Nina Studio es un sitio web pensado para facilitar el primer contacto entre el estudio y sus clientas.
+Na-Nina Studio es un sitio web desarrollado para un estudio de belleza de Rosario, Santa Fe, como adaptación de una solución de turnos creada inicialmente para Clásica & Moderna.
 
-La propuesta combina una presentación visual del negocio con un selector de fechas y horarios que permite iniciar la coordinación de un turno mediante WhatsApp.
+Ambos sitios comparten la misma estructura y funcionalidades, personalizadas según la identidad visual, los datos y los servicios de cada negocio.
 
-El desarrollo prioriza una experiencia sencilla, intuitiva y adaptable a distintos dispositivos, respetando la identidad visual del establecimiento.
+La propuesta combina la presentación del establecimiento, un selector de fechas y horarios de referencia y la posibilidad de iniciar la coordinación de un turno mediante WhatsApp. También incorpora un sistema de reseñas integrado con Google Sheets y Google Apps Script.
+
+El desarrollo prioriza una experiencia sencilla, intuitiva y adaptable a distintos dispositivos.
 
 ## Funcionalidades
 
@@ -89,21 +91,30 @@ Se conserva una integración con Google Apps Script para gestionar el envío y l
 
 ## Evolución del proyecto
 
-El sistema de turnos tuvo dos etapas de desarrollo:
+El sistema de turnos atravesó dos etapas de desarrollo a partir de la experiencia de uso en ambos negocios.
 
 **Versión inicial**
+
 - Agenda mensual sincronizada con Google Sheets mediante Google Apps Script.
-- Consulta de horarios ocupados.
-- Gestión de información vinculada a la agenda.
+- Carga y actualización periódica de días y horarios disponibles.
+- Consulta de disponibilidad desde el sitio web.
 
 **Versión actual**
+
 - Selector de fecha libre.
 - Horarios fijos de referencia.
 - Generación de mensajes personalizados.
 - Derivación directa a WhatsApp para consultar y coordinar los turnos.
 
-Esta evolución simplificó el flujo de solicitud y eliminó la necesidad de sincronizar una agenda externa para seleccionar fechas y horarios. La integración con Google Apps Script se conserva para el módulo de reseñas.
+**Motivo de la evolución**
 
+Aunque inicialmente se buscó centralizar la gestión de turnos mediante una agenda digital, los clientes habituales de ambos establecimientos continuaron solicitando sus turnos por WhatsApp, el canal que ya utilizaban desde hacía años.
+
+A partir de esa experiencia, se simplificó el funcionamiento: se eliminó la necesidad de cargar y sincronizar mensualmente la disponibilidad y se mantuvo WhatsApp como canal de coordinación final.
+
+La integración con Google Sheets y Google Apps Script continúa utilizándose exclusivamente para el envío y la consulta de reseñas.
+
+Este cambio permitió adaptar la herramienta a los hábitos reales de los usuarios y reducir las tareas de mantenimiento.
 ## Estructura del proyecto
 
 ```text
